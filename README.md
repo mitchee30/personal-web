@@ -1,6 +1,6 @@
 # personal-web
 
-Wenbo Zhi's portfolio. One painted sky over a lakeside town, and each page is a different time of day:
+My portfolio site. It's one painted sky over a lakeside town, and each page is a different time of day:
 
 | Page | File | Sky |
 |---|---|---|
@@ -10,9 +10,11 @@ Wenbo Zhi's portfolio. One painted sky over a lakeside town, and each page is a 
 | Projects | `projects.html` | night, with a comet |
 | Say hi | `contact.html` | dawn |
 
-- **English / 中文**: the button in the top-right switches languages and the choice is remembered. Every piece of text is written twice, as `<span class="en">` and `<span class="zh">`.
-- **Background music**: put the song at `assets/music/am.mp3`. Browsers only start audio after a click, so visitors press the record button. Pages switch in place, so the music keeps playing between pages.
-- **No build step**: plain HTML, CSS and JavaScript. The sky, clouds, stars and shoreline are drawn in code, with no images.
+Plain HTML, CSS and JavaScript with no build step. The sky, clouds, stars and shoreline are all drawn in code, no images.
+
+The button in the top right switches between English and 中文 and remembers your choice. Every piece of text is written twice, as `<span class="en">` and `<span class="zh">`.
+
+There's background music too (`assets/music/am.m4a`). Browsers only start audio after a click, so you press the record button. Pages switch in place, so the music keeps going between pages.
 
 ## Run locally
 
@@ -21,17 +23,19 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-Opening `index.html` straight from disk also works. Page links then do a normal reload, so the music restarts on every page.
+Opening `index.html` straight from disk works too, but then links do a full reload and the music restarts on every page.
 
 ## Files
 
 ```
 index.html, about.html, experience.html, projects.html, contact.html
 assets/style.css    colours for each sky, layout
-assets/site.js      language, sky, stars and comet, scene, music, page switching
-assets/music/       put am.mp3 here
+assets/site.js      language, sky, stars and comet, music, page switching
+assets/scenes.js, game.js, extras.js
+assets/music/       background song (am.m4a)
+hardware/           the desk sensor (see below)
 ```
 
-## Live site
+The home page can show the live temperature at my desk from a Raspberry Pi Pico W, see [hardware/desk-sensor](hardware/desk-sensor/README.md).
 
-GitHub Pages: Settings → Pages → Deploy from branch `main`, folder `/root`.
+To host it on GitHub Pages: Settings -> Pages -> deploy from branch `main`, root folder.
