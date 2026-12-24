@@ -39,3 +39,7 @@ hardware/           the desk sensor (see below)
 The home page can show the live temperature at my desk from a Raspberry Pi Pico W, see [hardware/desk-sensor](hardware/desk-sensor/README.md).
 
 To host it on GitHub Pages: Settings -> Pages -> deploy from branch `main`, root folder.
+
+## License
+
+The code is MIT licensed (see `LICENSE`). My resume, the images and the music in `assets/` are not covered by it.
